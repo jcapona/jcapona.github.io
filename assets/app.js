@@ -1,7 +1,7 @@
 var particles_config = {
   particles: {
     number: {
-      value: 80,
+      value: 100,
       density: {
         enable: true,
         value_area: 800
@@ -17,7 +17,7 @@ var particles_config = {
         color: "#000000"
       },
       polygon: {
-        nb_sides: 5
+        nb_sides: 6
       },
       image: {
         src: "img/github.svg",
@@ -26,28 +26,28 @@ var particles_config = {
       }
     },
     opacity: {
-      value: 0.5,
-      random: false,
+      value: 0.6,
+      random: true,
       anim: {
-        enable: false,
+        enable: true,
         speed: 1,
         opacity_min: 0.1,
         sync: false
       }
     },
     size: {
-      value: 3,
+      value: 4,
       random: true,
       anim: {
-        enable: false,
-        speed: 40,
-        size_min: 0.1,
+        enable: true,
+        speed: 3,
+        size_min: 0.5,
         sync: false
       }
     },
     line_linked: {
       enable: true,
-      distance: 110.48066982851817,
+      distance: 150,
       color: "#555555",
       opacity: 0.4,
       width: 1
@@ -56,12 +56,12 @@ var particles_config = {
       enable: true,
       speed: 6,
       direction: "none",
-      random: false,
+      random: true,
       straight: false,
       out_mode: "out",
       bounce: false,
       attract: {
-        enable: false,
+        enable: true,
         rotateX: 600,
         rotateY: 1200
       }
@@ -71,8 +71,8 @@ var particles_config = {
     detect_on: "canvas",
     events: {
       onhover: {
-        enable: false,
-        mode: "repulse"
+        enable: true,
+        mode: "grab"
       },
       onclick: {
         enable: true,
@@ -82,9 +82,9 @@ var particles_config = {
     },
     modes: {
       grab: {
-        distance: 400,
+        distance: 200,
         line_linked: {
-          opacity: 1
+          opacity: 0.4
         }
       },
       bubble: {
@@ -110,4 +110,3 @@ var particles_config = {
 };
 
 particlesJS('particles-js', particles_config);
-
