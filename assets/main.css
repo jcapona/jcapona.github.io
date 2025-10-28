@@ -1,249 +1,137 @@
-.hidden {
-  display: none;
+/* ========================================
+   Base Styles
+   ======================================== */
+
+body {
+  background-color: white;
+  margin: 0;
+  padding: 0;
 }
 
-.affix .hidden {
-  display: block !important;
+h1 {
+  font-family: 'Lato', sans-serif;
+  color: #666;
+  margin: 0;
+  text-align: center;
+  font-size: 5.5rem;
+  font-weight: 900;
+}
+
+p {
+  font-family: 'Lato', sans-serif;
+  font-weight: 300;
+  color: black;
+  text-align: center;
+  font-size: 1.5rem;
+  margin: 0;
 }
 
 .blue {
   color: #00A8E8;
 }
 
-body {
-  background-color: white;
-}
+/* ========================================
+   Layout Components
+   ======================================== */
 
-h1, h2, h3 {
-  font-family: 'Lato', sans-serif;
-  color: #666;
-  margin: 20px 0 20px 0;
-}
-
-p {
-  font-family: 'Lato', sans-serif;
-  font-weight: normal;
-  color: black;
-  text-align: right;
-}
-
-#nav {
-  background-color: black;
-  width: 100%;
-  min-height: 0;
-  max-height: auto;
-  margin:0;
-  border-color: transparent;
-}
-
-#nav.affix {
-  position: fixed;
-  z-index: 10000;
+#root {
+  position: absolute;
   top: 0;
   left: 0;
   width: 100%;
-  height: auto;
-  border: 0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
   margin-top: 0;
-  padding-top: 0px;
-  border-radius: 0;
-  animation: fadeIn 0.5s ease-in;
-  -webkit-animation: fadeIn 0.5s;
 }
 
-.navbar .navbar-nav {
-  display: inline-block;
-  float: none;
-  vertical-align: top;
-}
-
-.navbar .navbar-collapse {
-  text-align: center;
-}
-
-#nav-btns .active li, #nav-btns .active a {
-    background-color: black;
-    color: #00A8E8;
-    font-weight: bold;
-}
-
-.nav-buttons a {
-  font-family: 'Open Sans Condensed', sans-serif;
-  font-weight: 400;
-  font-size: 150%;
-  color: white;
-  text-decoration: none;
-  margin: 0 10px 0 10px;
-}
-
-.nav-buttons a:hover {
-  background:gray;
-  color: black;
-  transition: all ease .5s;
-  -webkit-transition: all ease .5s;
-  -moz-transition: all ease .5s;
-}
-
-#nav .container {
- padding: 10px 0 10px 0;
-}
-
-.arrow {
-  min-height: 10vh;
-  font-size: 400%;
-  color: #666;
-}
-
-#home {
-  padding-top: 10vh;
-  min-height: 100vh;
-  margin: 0;
+.content-wrapper {
+  max-width: 75rem;
+  padding: 0 1rem;
   position: relative;
+  box-sizing: border-box;
+  margin-top: 0 !important;
 }
 
-#home h1 {
-  text-align:center;
-  font-size: 550%;
-  font-weight: 900;
-  margin: 0;
-}
-
-#home p {
+.content-section {
+  width: 100%;
+  margin: 0 auto;
   text-align: center;
-  font-weight: 300;
-  font-size: 150%;
-  margin: 0;
+  box-sizing: border-box;
 }
 
-#about {
-  min-height: 90vh;
-  position: relative;
-  padding: 0;
-  background: url('img/me2.jpg') no-repeat center center;
-  background-size: cover;
-  overflow: hidden;
-}
-
-#about .row {
-  background-color: black;
-  min-height: 90vh;
-  opacity: 0.7;
-}
-
-#about h2{
-  font-size: 400%;
-  text-align: right;
-  margin: 100px 50px 30px 0;
-}
-
-#about p {
-  text-align: right;
-  font-weight: 300;
-  font-size: 200%;
-  color: white;
-  margin-right: 50px;
-}
-
-.portfolio {
-  margin:0;
-  height: auto;
-}
-
-.portfolio h2{
-  font-size: 400%;
-  text-align: center;
-  margin: 100px 0 75px 0;
-}
-
-#contact {
-  margin-top: 50px;
-  min-height: 90vh;
-}
-
-#contact h2{
-  font-size: 400%;
-  text-align: center;
-  margin: 100px 0 0 0;
-}
-
-#contact p {
-  color: black;
-  text-align: center;
-  font-size: 200%;
-  margin-bottom: 50px;
-}
+/* ========================================
+   Icons
+   ======================================== */
 
 .icons {
- text-align: center;
+  text-align: center;
 }
 
 .icons a {
   color: black;
-  font-family: 'Open Sans Condensed', sans-serif;
   font-weight: normal;
-  margin: 20px 0 0 0;
-  font-size: 5vh;
+  margin: 1.25rem 0 0 0;
+  font-size: 3rem;
+  transition: color 0.3s ease;
 }
 
 .icons a:hover {
-  color: #06AED5;
+  color: #00A8E8;
 }
 
-.row {
-  margin: 0;
-}
+/* ========================================
+   Particles Background
+   ======================================== */
 
-#port .col-md-4, #port .col-xs-12, #port .row {
-  margin: 0 0 0 0;
-  padding: 0 0 0 0;
-}
-
-.thumbnail {
-  position:relative;
-  overflow:hidden;
-  border-width: 0;
-  border-radius: 0;
-}
- 
-.caption {
-  position:absolute;
-  top: 0;
-  right: 0;
-  background: rgba(40,40,40, 0.8);
-  width: 100%;
-  height: 100%;
-  display: none;
-  z-index: 2;
-  padding: 30%;
-}
-
-.caption h3, .caption p, .caption h4, .caption a {
-  color: #fff;
-  text-align: center;
-  text-decoration: none;
-}
-
-.caption p {
-  font-size: 1vw;
-}
-
-.caption h3 {
-  font-size: 2vw;
-}
-
-#footer {
-  margin: 0 0 40px 0;
-}
-
-#particles-js{
-  width: 100%;
-  height: 100%;
+#particles-js {
+  width: 100vw;
+  height: 100vh;
   background-color: white;
   background-image: url('');
   background-size: cover;
   background-position: 50% 50%;
   background-repeat: no-repeat;
-  position: absolute;
+  position: fixed;
   top: 0;
   left: 0;
+}
+
+/* ========================================
+   Mobile-Friendly Media Queries
+   ======================================== */
+
+/* Tablets and small devices (portrait) */
+@media screen and (max-width: 768px) {
+  h1 {
+    font-size: 3rem;
+  }
+
+  p {
+    font-size: 1.2rem;
+  }
+
+  .icons a {
+    font-size: 2rem;
+    margin-top: 1.25rem;
+  }
+}
+
+/* Extra small devices (phones) */
+@media screen and (max-width: 480px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+
+  .icons a {
+    font-size: 1.75rem;
+    margin-top: 1.25rem;
+  }
 }

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -10,34 +11,34 @@
 
     <link href='https://fonts.googleapis.com/css?family=Lato:400,300,700,900' rel='stylesheet' type='text/css'>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"/>
     <link rel="stylesheet" type="text/css" href="assets/main.css">
 
-    <link rel="shortcut icon" href="icons/favicon.ico" type="image/x-icon"/>
+    <link rel="shortcut icon" href="icons/favicon.ico" type="image/x-icon" />
 
     <title>Jorge C&aacute;pona</title>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-144203755-1"></script>
-
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'UA-144203755-1');
-    </script>
 </head>
 
 <body>
-    <div id="home" class="count-particles container-fluid">
-        <span class="js-count-particles"></span>
+
+
+    <div id="root">
+        <!-- particles.js container -->
         <div id="particles-js"></div>
-            <div class="row" style="margin-top: 30vh;">
-                <div class="col-xs-12 col-md-12">
-                    <h1>JORGE <span class="blue">C&Aacute;PONA</span></h1>
-                </div>
-            <div class="col-xs-12 col-md-12">
+
+        <!-- stats - count particles -->
+        <div class="count-particles">
+            <span class="js-count-particles">--</span> particles
+        </div>
+
+        <!-- content -->
+        <div class="content-wrapper">
+            <div class="content-section">
+                <h1>JORGE <span class="blue">C&Aacute;PONA</span></h1>
+            </div>
+            <div class="content-section">
                 <p>SOFTWARE & ELECTRONICS ENGINEER</p>
             </div>
-            <div class="col-md-12 text-center icons">
+            <div class="content-section icons">
                 <a href="https://www.linkedin.com/in/jcapona" target="_blank"><i class="fa fa-linkedin fa-fw"></i></a>
                 <a href="https://github.com/jcapona" target="_blank"><i class="fa fa-github fa-fw"></i></a>
                 <a href="https://gitlab.com/jcapona" target="_blank"><i class="fa fa-gitlab fa-fw"></i></a>
@@ -49,8 +50,9 @@
     </div>
 
 
-  <script src="assets/particles.min.js"></script>
-  <script src="assets/app.js"></script>
+    <script src="assets/particles.min.js"></script>
+    <script src="assets/app.js"></script>
 
 </body>
+
 </html>
