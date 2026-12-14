@@ -1,58 +1,40 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Personal webpage">
-    <meta name="author" content="Jorge Capona">
-    <meta name="keywords" content="Software Engineer,Computer Scientist,Developer,Development">
-
-    <link href='https://fonts.googleapis.com/css?family=Lato:400,300,700,900' rel='stylesheet' type='text/css'>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" type="text/css" href="assets/main.css">
-
-    <link rel="shortcut icon" href="icons/favicon.ico" type="image/x-icon" />
-
-    <title>Jorge C&aacute;pona</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jorge Cápona</title>
+  <meta name="description" content="Jorge Cápona. Senior engineer with 15 years building production systems, focused on applied AI: LLM agents that make auditable decisions in regulated domains. Deep backend and distributed-systems experience, with roots in Linux platform and systems engineering.">
+  <link rel="icon" href="icons/favicon.ico" type="image/x-icon">
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
-
 <body>
+  <header class="bar grid">
+    <p class="bar-l">jorge.capona.cl</p>
+    <p class="bar-r">Viña del Mar, Chile <span class="coord">33°01′S 71°33′W</span></p>
+  </header>
 
+  <main class="card grid">
+    <h1 class="name"><span>Jorge Cápona</span></h1>
+    <p class="intro">Senior engineer with 15 years building production systems, focused on applied AI: LLM agents that make auditable decisions in regulated domains. Deep backend and distributed-systems experience, with roots in Linux platform and systems engineering.</p>
+    <nav class="links" aria-label="Profiles">
+      <a href="https://github.com/jcapona"><span class="l">GitHub<span class="arr" aria-hidden="true">↗</span></span><span class="u">github.com/jcapona</span></a>
+      <a href="https://www.linkedin.com/in/jcapona"><span class="l">LinkedIn<span class="arr" aria-hidden="true">↗</span></span><span class="u">linkedin.com/in/jcapona</span></a>
+    </nav>
+  </main>
 
-    <div id="root">
-        <!-- particles.js container -->
-        <div id="particles-js"></div>
-
-        <!-- stats - count particles -->
-        <div class="count-particles">
-            <span class="js-count-particles">--</span> particles
-        </div>
-
-        <!-- content -->
-        <div class="content-wrapper">
-            <div class="content-section">
-                <h1>JORGE <span class="blue">C&Aacute;PONA</span></h1>
-            </div>
-            <div class="content-section">
-                <p>SOFTWARE & ELECTRONICS ENGINEER</p>
-            </div>
-            <div class="content-section icons">
-                <a href="https://www.linkedin.com/in/jcapona" target="_blank"><i class="fa fa-linkedin fa-fw"></i></a>
-                <a href="https://github.com/jcapona" target="_blank"><i class="fa fa-github fa-fw"></i></a>
-                <a href="https://gitlab.com/jcapona" target="_blank"><i class="fa fa-gitlab fa-fw"></i></a>
-                <a href="https://www.medium.com/@jcapona" target="_blank"><i class="fa fa-medium fa-fw"></i></a>
-                <a href="https://www.twitter.com/jcapona" target="_blank"><i class="fa fa-twitter fa-fw"></i></a>
-                <a href="https://www.flickr.com/jcapona" target="_blank"><i class="fa fa-flickr fa-fw"></i></a>
-            </div>
-        </div>
-    </div>
-
-
-    <script src="assets/particles.min.js"></script>
-    <script src="assets/app.js"></script>
-
+  <footer class="after grid">
+    <h2 class="after-k">After hours</h2>
+    <ul class="pursuits">
+      <li><a href="https://foto.capona.cl">Street photography<span class="arr" aria-hidden="true">↗</span></a></li>
+      <li><a href="https://www.medium.com/@jcapona">Writing<span class="arr" aria-hidden="true">↗</span></a></li>
+    </ul>
+    <a class="prints" href="https://foto.capona.cl" aria-label="Street photographs at foto.capona.cl">
+      <img src="assets/photos/bald-spot.jpg" alt="" width="96" height="64" decoding="async">
+      <img src="assets/photos/not-for-sale.jpg" alt="" width="96" height="64" decoding="async">
+      <img src="assets/photos/ice-cream-patrol.jpg" alt="" width="96" height="64" decoding="async">
+    </a>
+  </footer>
 </body>
-
 </html>
